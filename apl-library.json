@@ -1,20 +1,20 @@
 {
-  "name": "secweb",
-  "package": "Secweb",
-  "version": "1.0.0",
-  "title": "مكتبة secweb — مكتبة Secweb للغة APL للغة APL",
-  "description": "مكتبة Secweb للغة APL. كلمات عربية للغة APL تلف حزمة Secweb.",
-  "entry": "secweb_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "Secweb"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "secweb"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-secweb"
+ "name": "secweb",
+ "package": "Secweb",
+ "version": "1.0.0",
+ "title": "مكتبة secweb للغة APL",
+ "description": "مكتبة Secweb للغة APL. كلمات عربية للغة APL تلف حزمة Secweb.",
+ "entry": "secweb_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "Secweb"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "secweb"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-secweb"
 }
