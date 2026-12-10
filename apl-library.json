@@ -3,7 +3,7 @@
  "package": "Secweb",
  "version": "1.0.0",
  "title": "مكتبة secweb للغة APL",
- "description": "مكتبة Secweb للغة APL. كلمات عربية للغة APL تلف حزمة Secweb.",
+ "description": "وسائط أمان لخوادم FastAPI بأسماء عربية: الترويسات والسياسات.",
  "entry": "secweb_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
